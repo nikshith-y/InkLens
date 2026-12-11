@@ -1,0 +1,1 @@
+Handwriting-to-text web app: draw characters on a canvas and get predictions with confidence scores, plus a from-scratch Grad-CAM heatmap showing which strokes drove each prediction. React + FastAPI + PyTorch (EMNIST CNN) + OpenCV preprocessing + MySQL logging.
